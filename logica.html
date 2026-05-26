@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>CODIGO DE EJERCICIO DE LÓGICA DE PROGRAMACIÓN</h2>
+
+    <div class="recuadro">
+        <pre>
+            <code>
+                <!-- pegar todo el código -->
+            </code>
+        </pre>
+    </div>
+
+    <div class="recuadro">
+        <pre>
+            <code>
+    import java.sql.SQLOutput;
+    import java.util.Scanner;
+
+    public class Main {
+        static void main() {
+
+
+            Scanner leer = new Scanner(System.in);
+            int tipoCliente;
+            String nombre;
+            String nombreTipo;
+            double compra, totalPagar;
+            double  dcto1=0, dcto2=0, valorDcto1, valorDcto2 , totalDcto ;
+
+            System.out.println("...... TIENDA EN LÍNEA EL MEJOR PRECIO .....");
+            System.out.println("Tipo de Cliente");
+            System.out.println(" 1 Nuevo");
+            System.out.println(" 2 Frecuente");
+            System.out.println(" 3 VIP");
+            System.out.println();
+
+            System.out.print("opcion-->   ");
+            tipoCliente = leer.nextInt();
+            leer.nextLine(); // <-- Limpiar el boofer
+
+            System.out.print("Nombre del cliente: ");
+            nombre = leer.nextLine();
+
+            System.out.print("Valor de la compra: ");
+            compra = leer.nextFloat();
+
+            switch (tipoCliente) {
+                case 1:
+                    dcto1 = 5;
+                    nombreTipo="Nuevo";
+                    break;
+                case 2:
+                    dcto1 = 10;
+                    nombreTipo="Frecuente";
+                    break;
+                case 3:
+                    dcto1 = 15;
+                    nombreTipo="VIP";
+                    break;
+                default:
+                    System.out.println("Error al digitar tipo de cliente....");
+                    nombreTipo="Incorrecto";
+                    break;
+            }
+
+            if (compra >= 10000000) {
+                dcto2 = 15;
+            } else {
+                dcto2 = 5;
+            }
+
+            valorDcto1 = compra * dcto1 / 100;
+            valorDcto2 = compra * dcto2 / 100;
+            totalDcto = valorDcto1 + valorDcto2;
+            totalPagar = compra - totalDcto;
+            System.out.println(".....FACTURA DE COMPRA.....");
+            System.out.println("Nombre del cliente: " + nombre);
+            System.out.println("Tipo cliente: " + nombreTipo);
+            System.out.printf("Valor de la compra inicial: $%,.1f\n",  compra);
+            System.out.println("Porcentaje concedido por el tipo cliente: " + dcto1 +"%");
+            System.out.println("Valor descuento por tipo cliente:     " + valorDcto1);
+            System.out.println("Porcentaje concedido adicional: " + dcto2 + "%");
+            System.out.println("Valor descuento adicional: " +  valorDcto2 );
+            System.out.println("Total descuentos: " + totalDcto);
+            System.out.println("Total a pagar: " + totalPagar);
+        }
+    }
+            </code>
+        </pre>
+    </div>
+    <h2>otro título</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem, deleniti. Qui et labore unde at rem corrupti exercitationem aspernatur laborum deserunt eum voluptatem amet aliquid ipsum odio, vitae iusto voluptatibus officia sint nulla nobis dolores quam officiis accusantium? Laudantium consequatur explicabo beatae eos quam magnam quia ex, earum mollitia maxime aut et blanditiis rerum nobis reprehenderit nesciunt doloribus autem quod distinctio, iusto delectus soluta sequi. Labore in quos aliquam qui minus blanditiis earum doloribus voluptas perferendis, dolor architecto nesciunt omnis incidunt alias soluta quod eaque! Explicabo, libero consequatur eveniet eligendi aspernatur quod temporibus iusto ea amet quibusdam aliquid atque ipsum!</p>
+</body>
+</html>
